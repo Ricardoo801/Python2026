@@ -1,0 +1,9 @@
+
+Começando com Listas (list) — Sem Métodos Avançados
+
+Pense em uma lista como uma fileira de gavetas numeradas. Cada gaveta guarda um valor e tem um número de identificação (chamado de índice), que sempre começa no 0.
+Para não complicar com comandos avançados de objetos (como .append() ou .remove()), vamos usar apenas o essencial:
+• Colchetes []: para criar a lista e acessar cada gaveta pelo número.
+• Operador +: para juntar listas ou adicionar um novo item ao final.
+• Função len(): para descobrir quantos itens existem na lista.
+• Laço for e range(): para percorrer todas as gavetas uma por uma.

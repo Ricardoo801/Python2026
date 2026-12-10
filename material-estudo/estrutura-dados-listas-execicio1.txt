@@ -1,0 +1,5 @@
+1. Guardando e Mostrando Valores
+	• Enunciado: Crie uma lista vazia numeros = []. Use um laço para pedir 5 números 
+    ao usuário e vá adicionando cada um na lista usando numeros = numeros + [valor]. 
+    Ao final, use outro laço com range(len(numeros)) para mostrar cada índice e o valor 
+    guardado nele.
